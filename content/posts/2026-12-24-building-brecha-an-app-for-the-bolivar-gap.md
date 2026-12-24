@@ -36,9 +36,9 @@ On top of that, it has historical charts, so you can see how the gap has been mo
 
 ### Rules first, AI second
 
-The signal in Brecha is based on rules. It's not an AI deciding things on its own.
+The signal in Brecha is based on rules.
 
-**[GUESS: I did this on purpose. When it comes to money, I want to be able to know why the app is telling me something. With a rule, I can go and look at it. With an AI model, I can't always do that.]**
+**[GUESS: It's not an AI deciding things on its own, and I did this on purpose. When it comes to money, I want to be able to know why the app is telling me something. With a rule, I can go and look at it. With an AI model, I can't always do that.]**
 
 There is AI in Brecha, but it has a different job: it helps with sentiment analysis.
 
@@ -48,7 +48,7 @@ There is AI in Brecha, but it has a different job: it helps with sentiment analy
 
 Vissu is a web app, made with React and Next.js. Brecha is a different beast: it's an iOS app, written in Swift and SwiftUI.
 
-For the backend I'm using Convex, with TypeScript. Vissu runs on Supabase, so this one is a change for me, too.
+For the backend I'm using Convex, with TypeScript. Vissu runs on Supabase, so that's different, too.
 
 **[DIEGO: Why Convex this time, and not Supabase? How was it to go from React to SwiftUI?]**
 
