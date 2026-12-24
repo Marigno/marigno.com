@@ -6,6 +6,9 @@ const _ = require('lodash');
 const moment = require('moment');
 const siteConfig = require('./data/SiteConfig');
 
+// Posts may have no categories, which GraphQL returns as null
+const getCategories = ({ node }) => node.frontmatter.categories ?? [];
+
 exports.onCreateNode = ({ node, actions, getNode }) => {
   const { createNodeField } = actions;
   let slug;
@@ -98,9 +101,9 @@ exports.createPages = async ({ graphql, actions }) => {
   }
 
   const tagSet = new Set();
-  const categorySet = new Set();
 
   const postsEdges = result.data.allMarkdownRemark.edges;
+  const categorySet = new Set(postsEdges.flatMap(getCategories));
 
   // Sort posts
   postsEdges.sort((postA, postB) => {
@@ -134,13 +137,6 @@ exports.createPages = async ({ graphql, actions }) => {
     const nextEdge = postsEdges[nextID];
     const prevEdge = postsEdges[prevID];
     const postsSlug = edge.node.fields.slug;
-
-    // Generate a list of categories
-    if (edge.node.frontmatter.categories.length > 0) {
-      edge.node.frontmatter.categories.forEach(category => {
-        categorySet.add(category);
-      });
-    }
 
     createPage({
       path: postsSlug,
