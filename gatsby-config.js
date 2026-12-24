@@ -20,6 +20,7 @@ module.exports = {
     'gatsby-transformer-sharp',
     'gatsby-plugin-lodash',
     'gatsby-plugin-emotion',
+    'gatsby-plugin-react-helmet', // Writes react-helmet tags into the built HTML
     {
       resolve: `gatsby-plugin-typography`,
       options: {

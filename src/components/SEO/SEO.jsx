@@ -1,8 +1,13 @@
 //src/components/SEO/SEO.jsx
 import React, { Component } from 'react';
 import Helmet from 'react-helmet';
+import { getSrc } from 'gatsby-plugin-image';
 import urljoin from 'url-join';
 import config from '../../../data/SiteConfig';
+
+// Posts without a usable cover share the site logo
+const getShareImage = ({ cover }) =>
+  (cover && getSrc(cover)) || config.siteLogo;
 
 class SEO extends Component {
   render() {
@@ -17,12 +22,7 @@ class SEO extends Component {
       description = postMeta.description
         ? postMeta.description
         : postNode.excerpt;
-      image =
-        postMeta.cover &&
-        ((postMeta.cover.childImageSharp.fluid &&
-          postMeta.cover.childImageSharp.fluid.src) ||
-          (postMeta.cover.childImageSharp.fixed &&
-            postMeta.cover.childImageSharp.fixed.src));
+      image = getShareImage(postMeta);
       postURL = urljoin(config.siteUrl, config.pathPrefix, postPath);
     } else {
       title = config.siteTitle;
