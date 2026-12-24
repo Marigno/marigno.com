@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 
+- `e5b7169` — Linked the English (`/cv`) and Spanish (`/cv_spanish`) CVs from `/about` and `/links`.
 - `54901f7` — End Soflyy and WPCodeBox roles in December 2026 on both CVs.
 - `ae9c6fc` — Add Moneta and Kuadre to both CVs.
 - `1413dc6` — Correct Vissu start year to 2023 on both CVs.

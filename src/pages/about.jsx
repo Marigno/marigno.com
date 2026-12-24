@@ -66,6 +66,14 @@ const AboutPage = () => {
         I'm a solo builder, too. In 2023, I started a financial app by myself to replace all my spreadsheets. <a href="https://vissu.app">Vissu</a> was born.
       </p>
 
+      <h2>My CV</h2>
+      <p>
+        You can read my CV in{' '}
+        <a href='/cv' hrefLang='en' target='_blank' rel='noopener noreferrer'>English</a>
+        {' '}or in{' '}
+        <a href='/cv_spanish' hrefLang='es' target='_blank' rel='noopener noreferrer'>Spanish</a>.
+      </p>
+
       <h2>Contacting me</h2>
       <p>
         You can reach out to me on{' '}
