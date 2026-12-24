@@ -4,7 +4,8 @@ backend:
   branch: master
 
 media_folder: 'content/images'
-public_folder: '/assets'
+# Relative to content/posts, so Gatsby can resolve covers picked in the editor
+public_folder: '../images'
 
 collections:
   - name: 'blog'
@@ -15,6 +16,13 @@ collections:
       - { name: 'title', label: 'Title', widget: 'string' }
       - { name: 'author', label: 'Author', widget: 'string' }
       - { name: 'date', label: 'Date', widget: 'datetime' }
+      - name: 'categories'
+        label: 'Categories'
+        widget: 'select'
+        multiple: true
+        min: 1
+        hint: 'The first one you pick becomes part of the post address. "popular" also lists the post on the home page.'
+        options: ['stories', 'poetry', 'review', 'essay', 'popular']
       - { name: 'picture', label: 'Picture desc', widget: 'string' }
       - { name: 'cover', label: 'Image', widget: 'image' }
       - { name: 'body', label: 'Body', widget: 'markdown' }
