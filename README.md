@@ -15,6 +15,13 @@ I've decided to start my blog with some simple, light weight, fast and avaiable 
 - [Emotion](https://github.com/emotion-js/emotion) - Great CSS-in-JS library
 - [Prettier](https://github.com/prettier/prettier) - Don't think about how your code looks but how it works
 
+## CV
+Both CV pages, `/cv` (English) and `/cv_spanish` (Spanish), are written by the build from one file: [`data/cv.ts`](data/cv.ts). Edit the content there only.
+
+- `npm run develop` shows them at `/cv` and `/cv_spanish`. Restart it after editing the file.
+- `npm run test:cv` checks the pages (Node 22.18 or later).
+- The Caracas contact details for visitors in Venezuela are in `netlify/lib/cv-location.ts`.
+
 ## License
 Licensed under the MIT License. Feel free to use parts of the code in your own projects with attribution!
 
