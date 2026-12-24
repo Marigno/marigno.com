@@ -76,7 +76,6 @@
     "gatsby"
   ],
   "license": "MIT",
-  "main": "n/a",
   "scripts": {
     "start": "npm run develop",
     "develop": "gatsby develop",
@@ -86,6 +85,8 @@
     "build:pp": "gatsby build --prefix-paths",
     "build:gh": "npm run clean && npm run build:pp && gh-pages -d public",
     "clean": "rm -rf public && rm -rf .cache",
+    "test:cv": "node --test src/cv/*.test.ts",
+    "test:edge": "node --test netlify/tests/*.test.ts",
     "lint:js": "eslint --ext .js,.jsx .",
     "lint:md": "remark content/",
     "write-good": "write-good $(glob 'content/posts/**/*.md')",
