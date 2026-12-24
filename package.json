@@ -76,7 +76,6 @@
     "gatsby"
   ],
   "license": "MIT",
-  "main": "n/a",
   "scripts": {
     "start": "npm run develop",
     "develop": "gatsby develop",
