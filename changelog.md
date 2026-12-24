@@ -11,6 +11,7 @@
 - `ff7a4e9` — Generate both CV pages from one typed file, `data/cv.ts`, with the same content and addresses.
 - `5e073ce` — Remove the placeholder `main` field from `package.json`, which broke Gatsby's TypeScript build.
 - `38032d8` — Show both CVs in `gatsby develop`, and document how to edit them.
+- `255daee` — On phones, show the CV contact details right after the name, and remove the repeated LinkedIn link from them.
 
 ## 2026-08-11
 
