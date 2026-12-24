@@ -2,6 +2,9 @@
 
 ## 2026-12-24
 
+- `d704c00` — Posts without categories no longer break the build; their page omits the category links.
+- `2e39e2e` — Added a categories field to the `/admin` editor, and made it save covers as `../images/...` so they show up on the site.
+- `2eb5023` — Page titles and share tags are now part of the built HTML (`gatsby-plugin-react-helmet`), and each post shares its own cover image, or the site logo when it has none.
 - `e5b7169` — Linked the English (`/cv`) and Spanish (`/cv_spanish`) CVs from `/about` and `/links`.
 - `54901f7` — End Soflyy and WPCodeBox roles in December 2026 on both CVs.
 - `ae9c6fc` — Add Moneta and Kuadre to both CVs.

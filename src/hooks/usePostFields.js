@@ -14,7 +14,7 @@ export const usePostFields = postEdges =>
           date: postEdge.node.fields.date,
           excerpt: postEdge.node.excerpt,
           timeToRead: postEdge.node.timeToRead,
-          categories: postEdge.node.frontmatter.categories,
+          categories: postEdge.node.frontmatter.categories ?? [],
         });
       });
     }

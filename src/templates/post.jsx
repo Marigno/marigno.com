@@ -18,6 +18,7 @@ const PostTemplate = props => {
   const { slug } = pageContext;
   const postNode = data.markdownRemark;
   const post = postNode.frontmatter;
+  const categories = post.categories ?? [];
   const { fancyDate } = postNode.fields;
   //const githubLink = `${config.repo}/blob/master/content/posts/${fileName}.md`;
 
@@ -60,11 +61,11 @@ const PostTemplate = props => {
           <small>
             {' • '}
             <i><span>photo by {post.picture}</span></i>
-            {' • '}
-            {post.categories.map((category, index) => (
+            {categories.length > 0 && ' • '}
+            {categories.map((category, index) => (
               <React.Fragment key={category}>
                 <Link to={`/${category}/`}>{category}</Link>
-                {index < post.categories.length - 1 && ', '}
+                {index < categories.length - 1 && ', '}
               </React.Fragment>
             ))}
           </small>
