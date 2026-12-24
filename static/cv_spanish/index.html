@@ -174,8 +174,8 @@
     .name{ font-size:36px; }
     .subtitle{ font-size:15px; }
     .header-links{ font-size:11px; }
-    .cv-grid{ column-gap:38px; }
-    .entry{ margin-bottom:12px; }
+    .cv-grid{ grid-template-columns:2.1fr 1fr; column-gap:32px; }
+    .entry{ margin-bottom:10px; }
     h2.sec{ font-size:12.5px; margin:18px 0 10px; }
     .side-col h2.sec{ margin-top:20px; }
     .entry-title{ font-size:13px; }
@@ -222,18 +222,18 @@
       <div class="entry">
         <p class="entry-title"><b>Soflyy</b> (WP All Import / WP All Export), Remoto — Especialista en Soporte Técnico y Desarrollador</p>
         <p class="entry-url"><a href="https://www.wpallimport.com/">www.wpallimport.com</a></p>
-        <p class="entry-date">Abril 2020 – Actualidad</p>
+        <p class="entry-date">Abril 2020 – Diciembre 2026</p>
         <p class="desc">Desarrollo y soporte técnico avanzado de los plugins WP All Import y WP All Export:
         corrección de errores, add-ons, mejoras internas y flujos con IA que optimizan el soporte y las
-        operaciones, con PHP, JavaScript, React y Next.js. Convierto problemas recurrentes de clientes en
-        feedback de producto y contribuyo con documentación, QA y lanzamientos en otros productos de
+        operaciones, con PHP, JavaScript, React y Next.js. Convertí problemas recurrentes de clientes en
+        feedback de producto y contribuí con documentación, QA y lanzamientos en otros productos de
         Soflyy (Breakdance, Oxygen, AnalyticsWP, WPCodeBox).</p>
       </div>
 
       <div class="entry">
         <p class="entry-title"><b>WPCodeBox</b>, Remoto — Desarrollo Web y Proyectos Especiales</p>
         <p class="entry-url"><a href="https://wpcodebox.com/">wpcodebox.com</a></p>
-        <p class="entry-date">Diciembre 2024 – Actualidad</p>
+        <p class="entry-date">Diciembre 2024 – Diciembre 2026</p>
         <p class="desc">Asignación interna de Soflyy: desarrollo y mantenimiento de los sitios web del
         producto, con proyectos de integraciones, SEO técnico, sistemas de contenido y operaciones de
         producto, apoyando iniciativas de ingeniería, producto y growth.</p>
@@ -267,7 +267,7 @@
       <div class="entry">
         <p class="entry-title"><b>Vissu Finances</b> — Fundador y desarrollador full stack</p>
         <p class="entry-url"><a href="https://vissu.app/">vissu.app</a></p>
-        <p class="entry-date">2022 – Actualidad</p>
+        <p class="entry-date">2023 – Actualidad</p>
         <p class="desc">App multidivisa de finanzas personales para freelancers, nómadas digitales,
         emprendedores e inversionistas, construida de extremo a extremo: cuentas, transacciones,
         presupuestos, patrimonio neto e inversiones. React, Next.js y TypeScript con
@@ -282,6 +282,30 @@
         Telegram y la API de Binance. Node.js, grammY, SQLite, Zod y Vitest, con autorización de
         administradores, alias de direcciones validados, políticas de transacción y una suite de
         48 pruebas automatizadas; desplegado como servicio Linux.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Moneta</b> — Bot de Telegram y app web para liquidar cambios de divisas</p>
+        <p class="entry-date">2026 – Actualidad</p>
+        <p class="desc">Lleva la cuenta de rondas de cambio de moneda fiat a USDT entre operadores, con tasas y
+        saldos al día. Claude lee las capturas de los pagos y las transferencias se confirman en la blockchain
+        de TRON. TypeScript, Node.js, grammY, Hono, htmx, SQLite y Vitest; autoalojado con Docker.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Chisel</b> — Registro de comidas y entrenamientos para iPhone y web</p>
+        <p class="entry-date">2026 – Actualidad</p>
+        <p class="desc">App personal que registra comidas por foto o texto, planifica y guarda sesiones de gimnasio,
+        lee datos de Apple Health y propone ajustes semanales de objetivos. Apps en SwiftUI y Next.js con un
+        mismo backend en Supabase y un sistema de diseño común; Claude analiza las fotos de comida.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Kuadre</b> — Libro de cuentas para mesas de cambio <span style="color:var(--muted)">(en desarrollo)</span></p>
+        <p class="entry-date">2026 – Actualidad</p>
+        <p class="desc">Registra cambios entre cualquier par de monedas, los valora en USDT y lleva el estado de
+        cuenta de cada cliente. Los datos entran por un formulario, un chat en lenguaje natural o un bot de
+        Telegram. Next.js, React, TypeScript, PostgreSQL, Drizzle ORM y Tailwind CSS.</p>
       </div>
 
       <div class="entry">
@@ -334,10 +358,12 @@
     <div class="side-col">
 
       <div class="contact">
+        <!-- location:start (netlify/edge-functions/cv-location.ts replaces this for visitors in Venezuela) -->
         <p class="strong">Bogotá, Colombia</p>
         <p>Abierto a oportunidades remotas</p>
         <p>(reubicación posible)</p>
         <p class="strong">+57 316 748 7386 <span style="color:var(--muted);font-weight:400">(WhatsApp)</span></p>
+        <!-- location:end -->
         <p><a href="mailto:diego@marigno.com">diego@marigno.com</a></p>
         <p><a href="https://www.linkedin.com/in/diego-marigno">linkedin.com/in/diego-marigno</a></p>
       </div>

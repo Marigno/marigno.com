@@ -174,8 +174,8 @@
     .name{ font-size:36px; }
     .subtitle{ font-size:15px; }
     .header-links{ font-size:11px; }
-    .cv-grid{ column-gap:38px; }
-    .entry{ margin-bottom:12px; }
+    .cv-grid{ grid-template-columns:2.1fr 1fr; column-gap:32px; }
+    .entry{ margin-bottom:10px; }
     h2.sec{ font-size:12.5px; margin:18px 0 10px; }
     .side-col h2.sec{ margin-top:20px; }
     .entry-title{ font-size:13px; }
@@ -223,19 +223,19 @@
       <div class="entry">
         <p class="entry-title"><b>Soflyy</b> (WP All Import / WP All Export), Remote — Technical Support Specialist &amp; Developer</p>
         <p class="entry-url"><a href="https://www.wpallimport.com/">www.wpallimport.com</a></p>
-        <p class="entry-date">April 2020 – Present</p>
+        <p class="entry-date">April 2020 – December 2026</p>
         <p class="desc">Development and advanced technical support for the WP All Import and WP All Export
         plugins: bug fixes, add-ons, internal improvements, and AI-assisted workflows that streamline
-        support and operations, using PHP, JavaScript, React, and Next.js. Translate recurring customer
-        problems into product feedback and contribute documentation, QA, and product launches across
+        support and operations, using PHP, JavaScript, React, and Next.js. Translated recurring customer
+        problems into product feedback and contributed documentation, QA, and product launches across
         other Soflyy products (Breakdance, Oxygen, AnalyticsWP, WPCodeBox).</p>
       </div>
 
       <div class="entry">
         <p class="entry-title"><b>WPCodeBox</b>, Remote — Web Development &amp; Special Projects</p>
         <p class="entry-url"><a href="https://wpcodebox.com/">wpcodebox.com</a></p>
-        <p class="entry-date">December 2024 – Present</p>
-        <p class="desc">Internal Soflyy product assignment: develop and maintain the product's websites
+        <p class="entry-date">December 2024 – December 2026</p>
+        <p class="desc">Internal Soflyy product assignment: developed and maintained the product's websites
         and web resources, with projects spanning integrations, technical SEO, content systems, and
         product operations, supporting engineering, product, and growth initiatives.</p>
       </div>
@@ -268,7 +268,7 @@
       <div class="entry">
         <p class="entry-title"><b>Vissu Finances</b> — Founder &amp; full-stack developer</p>
         <p class="entry-url"><a href="https://vissu.app/">vissu.app</a></p>
-        <p class="entry-date">2022 – Present</p>
+        <p class="entry-date">2023 – Present</p>
         <p class="desc">Multi-currency personal-finance app for freelancers, digital nomads, entrepreneurs,
         and investors, built end to end: accounts, transactions, budgets, net worth, and investment
         tracking. React, Next.js, and TypeScript with Supabase/PostgreSQL, Stripe, Chakra UI, SWR, Zod,
@@ -282,6 +282,30 @@
         and the Binance API. Node.js, grammY, SQLite, Zod, and Vitest, with administrator authorization,
         validated address aliases, transaction policies, and a 48-test automated suite; deployed as a
         Linux service.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Moneta</b> — Telegram bot &amp; web app for currency-exchange settlement</p>
+        <p class="entry-date">2026 – Present</p>
+        <p class="desc">Tracks fiat-to-USDT exchange rounds across operators, with running rates and balances.
+        Claude reads payment screenshots, and transfers are confirmed on the TRON blockchain. TypeScript,
+        Node.js, grammY, Hono, htmx, SQLite, and Vitest; self-hosted with Docker.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Chisel</b> — Food &amp; training tracker for iPhone and web</p>
+        <p class="entry-date">2026 – Present</p>
+        <p class="desc">Personal tracker that logs meals by photo or text, plans and records gym sessions, reads
+        Apple Health data, and proposes weekly target adjustments. SwiftUI and Next.js apps sharing one
+        Supabase backend and a common design system; Claude analyzes food photos.</p>
+      </div>
+
+      <div class="entry">
+        <p class="entry-title"><b>Kuadre</b> — Ledger for currency-exchange desks <span style="color:var(--muted)">(in development)</span></p>
+        <p class="entry-date">2026 – Present</p>
+        <p class="desc">Records trades between any currencies, values them in USDT, and keeps a statement for
+        each client. Entries come from a form, a natural-language chat, or a Telegram bot. Next.js, React,
+        TypeScript, PostgreSQL, Drizzle ORM, and Tailwind CSS.</p>
       </div>
 
       <div class="entry">
@@ -334,10 +358,12 @@
     <div class="side-col">
 
       <div class="contact">
+        <!-- location:start (netlify/edge-functions/cv-location.ts replaces this for visitors in Venezuela) -->
         <p class="strong">Bogotá, Colombia</p>
         <p>Open to remote opportunities</p>
         <p>(relocation possible)</p>
         <p class="strong">+57 316 748 7386 <span style="color:var(--muted);font-weight:400">(WhatsApp)</span></p>
+        <!-- location:end -->
         <p><a href="mailto:diego@marigno.com">diego@marigno.com</a></p>
         <p><a href="https://www.linkedin.com/in/diego-marigno">linkedin.com/in/diego-marigno</a></p>
       </div>
