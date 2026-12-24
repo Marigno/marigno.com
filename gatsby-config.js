@@ -100,6 +100,7 @@ module.exports = {
         color: config.themeColor,
       },
     },
+    'cv-pages', // Local plugin: plugins/cv-pages
     'gatsby-plugin-catch-links',
     'gatsby-plugin-sitemap',
     {
