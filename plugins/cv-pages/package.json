@@ -1,0 +1,6 @@
+{
+  "name": "cv-pages",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Writes /cv and /cv_spanish from data/cv.ts."
+}

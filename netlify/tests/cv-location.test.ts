@@ -1,21 +1,22 @@
 import assert from "node:assert/strict"
-import { readFile } from "node:fs/promises"
 import { test } from "node:test"
+import { cv } from "../../data/cv.ts"
+import { renderCv } from "../../src/cv/renderCv.ts"
 import handler from "../edge-functions/cv-location.ts"
 
 const pages = {
   "/cv/": {
-    file: "static/cv/index.html",
+    language: "en",
     lines: ["Open to remote opportunities", "(relocation possible)"],
   },
   "/cv_spanish/": {
-    file: "static/cv_spanish/index.html",
+    language: "es",
     lines: ["Abierto a oportunidades remotas", "(reubicación posible)"],
   },
 } as const
 
 const visit = async (path: keyof typeof pages, country?: string) => {
-  const html = await readFile(pages[path].file, "utf8")
+  const html = renderCv(cv, pages[path].language)
   const original = new Response(html, {
     headers: { "content-type": "text/html; charset=UTF-8", etag: '"abc"' },
   })
