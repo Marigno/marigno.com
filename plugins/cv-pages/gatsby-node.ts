@@ -14,10 +14,15 @@ const writePage = async (root: string, language: Language): Promise<void> => {
   await writeFile(path.join(folder, "index.html"), renderCv(cv, language))
 }
 
-// Runs for both `gatsby build` and `gatsby develop`.
-export const onPostBootstrap: GatsbyNode["onPostBootstrap"] = async ({
-  store,
-}) => {
+export const onPostBuild: GatsbyNode["onPostBuild"] = async ({ store }) => {
   const { directory } = store.getState().program
   await Promise.all(LANGUAGES.map((language) => writePage(directory, language)))
 }
+
+// `gatsby develop` does not serve plain HTML files, so it needs these routes.
+export const onCreateDevServer: GatsbyNode["onCreateDevServer"] = ({ app }) =>
+  LANGUAGES.forEach((language) =>
+    app.get(PATHS[language], (_request: unknown, response: any) =>
+      response.type("html").send(renderCv(cv, language))
+    )
+  )
