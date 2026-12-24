@@ -35,7 +35,6 @@ const renderContact = (contact: Contact, language: Language): string =>
       url: `mailto:${contact.email}`,
       text: contact.email,
     })}</p>`,
-    `<p>${renderLink(contact.profile)}</p>`,
     `</div>`,
   ].join("\n")
 
@@ -68,6 +67,7 @@ export const renderSideColumn = (cv: Cv, language: Language): string =>
   [
     `<div class="side-col">`,
     renderContact(cv.contact, language),
+    `<div class="side-body">`,
     renderHeading(LABELS.skills, language),
     `<ul class="skills">`,
     renderAll(cv.skills, renderSkill, language),
@@ -79,6 +79,7 @@ export const renderSideColumn = (cv: Cv, language: Language): string =>
     renderHeading(LABELS.links, language),
     `<div class="links">`,
     renderAll(cv.links, renderLabeledLink, language),
+    `</div>`,
     `</div>`,
     `</div>`,
   ].join("\n")

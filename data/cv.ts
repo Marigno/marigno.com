@@ -262,7 +262,6 @@ export const cv: Cv = {
     phone: "+57 316 748 7386",
     phoneNote: "(WhatsApp)",
     email: "diego@marigno.com",
-    profile: LINKEDIN,
   },
   skills: [
     {

@@ -117,7 +117,12 @@ export const styles = `  :root{
       box-shadow:0 1px 5px rgba(0,0,0,.15);
       overflow-wrap:break-word;
     }
-    .cv-grid{ grid-template-columns:1fr; column-gap:0; }
+    /* One column, with the contact block right after the name. */
+    .cv-grid{ display:flex; flex-direction:column; align-items:stretch; }
+    .main-col, .side-col{ display:contents; }
+    header{ order:-2; }
+    .contact{ order:-1; }
+    .main-body > .entry:last-child{ margin-bottom:0; }
     .name{ font-size:36px; }
     .subtitle{ font-size:17px; }
     .subtitle .sub-break{ display:inline; }  /* mobile: one role per line */

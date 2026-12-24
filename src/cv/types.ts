@@ -52,7 +52,6 @@ export interface Contact {
   readonly phone: string
   readonly phoneNote: string
   readonly email: string
-  readonly profile: Link
 }
 
 export interface SpokenLanguage {

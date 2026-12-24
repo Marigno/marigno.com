@@ -67,6 +67,7 @@ export const renderMainColumn = (cv: Cv, language: Language): string =>
   [
     `<div class="main-col">`,
     renderHeader(cv, language),
+    `<div class="main-body">`,
     renderHeading(LABELS.profile, language),
     `<p class="profile">\n${say(cv.profile, language)}\n</p>`,
     renderHeading(LABELS.experience, language),
@@ -76,5 +77,6 @@ export const renderMainColumn = (cv: Cv, language: Language): string =>
     renderOtherWork(cv.otherWork, language),
     renderHeading(LABELS.education, language),
     renderEntries(cv.education, language),
+    `</div>`,
     `</div>`,
   ].join("\n")

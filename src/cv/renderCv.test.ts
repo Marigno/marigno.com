@@ -20,6 +20,14 @@ languages.forEach((language) => {
     assert.equal(count(html, /undefined|\[object/g), 0)
   })
 
+  test(`${language}: the contact block leaves LinkedIn to the header`, () => {
+    const contact = html.match(/<div class="contact">[\s\S]*?<\/div>/)![0]
+    const header = html.match(/<header>[\s\S]*?<\/header>/)![0]
+    assert.ok(contact.includes("mailto:"))
+    assert.ok(!contact.includes("linkedin"))
+    assert.ok(header.includes("linkedin"))
+  })
+
   test(`${language}: the location block is marked exactly once`, () => {
     assert.equal(count(html, /<!-- location:start[^>]*-->/g), 1)
     assert.equal(count(html, /<!-- location:end -->/g), 1)
