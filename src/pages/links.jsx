@@ -6,6 +6,7 @@ import styled from "@emotion/styled";
 
 import config from "../../data/SiteConfig";
 import {
+  CvIcon,
   GithubIcon,
   LinkedinIcon,
   RssIcon,
@@ -89,6 +90,28 @@ const LinksPage = () => {
           <LinkContent href="/">
             <RssIcon />
             <p>My blog</p>
+          </LinkContent>
+        </LinkWrapper>
+        <LinkWrapper>
+          <LinkContent
+            href="/cv"
+            hrefLang="en"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <CvIcon />
+            <p>My CV (English)</p>
+          </LinkContent>
+        </LinkWrapper>
+        <LinkWrapper>
+          <LinkContent
+            href="/cv_spanish"
+            hrefLang="es"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <CvIcon />
+            <p lang="es">Mi CV (español)</p>
           </LinkContent>
         </LinkWrapper>
         <LinkWrapper>
