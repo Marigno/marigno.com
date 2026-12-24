@@ -8,6 +8,9 @@
 - `22cd08b` — Widen the printed main column so both CVs still fit two A4 pages.
 - `253c2aa` — Show Caracas contact details on the CVs to visitors in Venezuela.
 - `8868376` — Add Chisel to both CVs.
+- `ff7a4e9` — Generate both CV pages from one typed file, `data/cv.ts`, with the same content and addresses.
+- `5e073ce` — Remove the placeholder `main` field from `package.json`, which broke Gatsby's TypeScript build.
+- `38032d8` — Show both CVs in `gatsby develop`, and document how to edit them.
 
 ## 2026-08-11
 
