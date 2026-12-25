@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25
+
+- `49b712b` — Removed the CV section from `/about`.
+- `860f57f` — `/links` now shows the CV links only when the address has the `cv` parameter: `/links/?cv`.
+
 ## 2026-12-24
 
 - `d704c00` — Posts without categories no longer break the build; their page omits the category links.
