@@ -20,6 +20,7 @@ Both CV pages, `/cv` (English) and `/cv_spanish` (Spanish), are written by the b
 
 - `npm run develop` shows them at `/cv` and `/cv_spanish`. Restart it after editing the file.
 - `npm run test:cv` checks the pages (Node 22.18 or later).
+- No page links to them by default. The Links page shows both links at `/links/?cv`.
 - The Caracas contact details for visitors in Venezuela are in `netlify/lib/cv-location.ts`.
 
 ## License

@@ -12,6 +12,7 @@ import {
   RssIcon,
   VissuIcon,
 } from "../components/Footer/components/Icons";
+import { useHasQueryParam } from "../hooks/useHasQueryParam";
 
 const LinksHeader = styled.div`
   display: flex;
@@ -73,7 +74,37 @@ const LinkContent = styled.a`
   }
 `;
 
-const LinksPage = () => {
+const CvLinks = () => (
+  <>
+    <LinkWrapper>
+      <LinkContent
+        href="/cv"
+        hrefLang="en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <CvIcon />
+        <p>My CV (English)</p>
+      </LinkContent>
+    </LinkWrapper>
+    <LinkWrapper>
+      <LinkContent
+        href="/cv_spanish"
+        hrefLang="es"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <CvIcon />
+        <p lang="es">Mi CV (español)</p>
+      </LinkContent>
+    </LinkWrapper>
+  </>
+);
+
+const LinksPage = ({ location }) => {
+  // The CV links only show at /links/?cv
+  const showCv = useHasQueryParam(location.search, "cv");
+
   return (
     <Layout>
       <Helmet title={`Links | ${config.siteTitle}`} />
@@ -92,28 +123,7 @@ const LinksPage = () => {
             <p>My blog</p>
           </LinkContent>
         </LinkWrapper>
-        <LinkWrapper>
-          <LinkContent
-            href="/cv"
-            hrefLang="en"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <CvIcon />
-            <p>My CV (English)</p>
-          </LinkContent>
-        </LinkWrapper>
-        <LinkWrapper>
-          <LinkContent
-            href="/cv_spanish"
-            hrefLang="es"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <CvIcon />
-            <p lang="es">Mi CV (español)</p>
-          </LinkContent>
-        </LinkWrapper>
+        {showCv && <CvLinks />}
         <LinkWrapper>
           <LinkContent
             href="https://vissu.app/"
